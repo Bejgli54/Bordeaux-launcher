@@ -1,2 +1,2 @@
 # Bordeaux-launcher
-This is a game launcher for linux.
+This is a minimalistic game launcher for Linux.
